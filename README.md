@@ -1,6 +1,6 @@
 # SchemaTrail
 
-[![Publish NuGet package](https://github.com/nikvoronin/SchemaTrail/actions/workflows/publish.yml/badge.svg)](https://github.com/nikvoronin/SchemaTrail/actions/workflows/publish.yml) [![NuGet](https://img.shields.io/nuget/v/FastKMeans?logo=nuget)](https://www.nuget.org/packages/SchemaTrail)
+[![Publish NuGet package](https://github.com/nikvoronin/SchemaTrail/actions/workflows/publish.yml/badge.svg)](https://github.com/nikvoronin/SchemaTrail/actions/workflows/publish.yml) [![NuGet](https://img.shields.io/nuget/v/SchemaTrail?logo=nuget)](https://www.nuget.org/packages/SchemaTrail)
 
 A tiny, PostgreSQL-only SQL migration library for .NET.
 
